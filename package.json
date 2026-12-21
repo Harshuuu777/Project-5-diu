@@ -1,0 +1,10 @@
+{
+  "name": "cartwell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "npx esbuild js/main.js --bundle --minify --format=esm --outfile=dist/js/main.js && npx esbuild css/style.css --minify --outfile=dist/css/style.css && node scripts/build-html.js"
+  }
+}
